@@ -6,3 +6,5 @@
 Код виджета UI https://github.com/Printrobot/calcWidget-UI
 
 Документация о работе виджетов https://github.com/Printrobot/calcWidget-UI/tree/dev/docs
+
+Пример на компонентах AntDesign https://the-print-calculator.netlify.app/
