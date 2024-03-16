@@ -1,4 +1,5 @@
 # Модули и интерфейсы [printrobot.net](http://printrobot.net/)
+Схема модулей в draw.io https://drive.google.com/file/d/1F3AnBAyViurPvIXLADV_B2MJQ4aJa751/view?usp=sharing
 
 ## Public `sprint_1`
 
