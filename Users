@@ -1,0 +1,12 @@
+## Customer of printing production
+
+Заказчики печатной продукции. Имеют доступ к платформе PrintRobot
+
+## Provider user
+
+Владелец - Регистриует типографию (Printshop) на платформе PrintRobot. Может иметь несколько типографий.
+Администратор системы для настройки конкретной Printshop.
+
+## Employee Printshop
+
+Сотрудник типографии.
